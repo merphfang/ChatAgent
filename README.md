@@ -49,7 +49,7 @@ The API now registers `EcommerceAgentDbContext` from the Data project and stores
 Development connection string:
 
 ```json
-"SqlServer": "Server=.\\SQLEXPRESS;Database=EcommerceAgent;User Id=mpaq;Password=mpaq9411;MultipleActiveResultSets=True;PersistSecurityInfo=True;TrustServerCertificate=True;Encrypt=False"
+"SqlServer": "Server=.\\SQLEXPRESS;Database=EcommerceAgent;User Id=<user>;Password=<password>;MultipleActiveResultSets=True;PersistSecurityInfo=True;TrustServerCertificate=True;Encrypt=False"
 ```
 
 Create/update the database:

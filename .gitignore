@@ -10,6 +10,7 @@ obj/
 
 # Local secrets and environment overrides
 .env
+appsettings.Development.json
 appsettings.Local.json
 secrets.json
 
