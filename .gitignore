@@ -1,0 +1,20 @@
+bin/
+obj/
+.vs/
+.vscode/
+.git.*-backup/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local secrets and environment overrides
+.env
+appsettings.Local.json
+secrets.json
+
+# Logs and temporary files
+*.log
+*.tmp
+TestResults/
+coverage/
